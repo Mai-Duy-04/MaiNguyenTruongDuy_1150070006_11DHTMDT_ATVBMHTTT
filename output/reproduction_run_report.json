@@ -1,0 +1,116 @@
+{
+  "project": "CTI Sharing Research Reproduction",
+  "source_article": "Abraham, Bélanger & Daultrey (2025), Journal of Cybersecurity, DOI: 10.1093/cybsec/tyaf016",
+  "scope_note": "Published tables/framework reconstructed from supplied workbooks; thematic counts are secondary deductive coding of eight published quotations, not a recreation of the authors' original 40-interview analysis.",
+  "key_results": {
+    "table1_references": 7,
+    "table2_experts": 40,
+    "table2_groups": 4,
+    "table3_original_entries": 35,
+    "table3_cleaned_supplementary_entries": 34,
+    "published_quotes_used_secondarily": 8,
+    "retained_secondary_code_assignments": 16,
+    "excluded_candidate_assignments": 2,
+    "context_only_quotes": 1,
+    "framework_factors": 10,
+    "factors_observed_in_quote_subset": 9,
+    "comparison_status": {
+      "Consistent": 6,
+      "Partially Consistent": 3,
+      "Insufficient Evidence": 1
+    }
+  },
+  "validation": [
+    {
+      "check": "Table 1 selected references",
+      "observed": 7,
+      "expected": 7,
+      "status": "PASS"
+    },
+    {
+      "check": "Table 2 expert groups",
+      "observed": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "Table 2 total experts",
+      "observed": 40,
+      "expected": 40,
+      "status": "PASS"
+    },
+    {
+      "check": "Table 3 original listed entries",
+      "observed": 35,
+      "expected": 35,
+      "status": "PASS"
+    },
+    {
+      "check": "Table 3 cleaned supplementary entries",
+      "observed": 34,
+      "expected": 34,
+      "status": "PASS"
+    },
+    {
+      "check": "Published quotations available for secondary analysis",
+      "observed": 8,
+      "expected": 8,
+      "status": "PASS"
+    },
+    {
+      "check": "Retained secondary code assignments",
+      "observed": 16,
+      "expected": 16,
+      "status": "PASS"
+    },
+    {
+      "check": "Excluded candidate assignments",
+      "observed": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "Context-only quotations",
+      "observed": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "Framework factors in codebook",
+      "observed": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "Observed framework factors in retained codes",
+      "observed": 9,
+      "expected": 9,
+      "status": "PASS"
+    },
+    {
+      "check": "Factors compared",
+      "observed": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "Consistent factors",
+      "observed": 6,
+      "expected": 6,
+      "status": "PASS"
+    },
+    {
+      "check": "Partially consistent factors",
+      "observed": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "Insufficient-evidence factors",
+      "observed": 1,
+      "expected": 1,
+      "status": "PASS"
+    }
+  ],
+  "overall_validation": "PASS"
+}

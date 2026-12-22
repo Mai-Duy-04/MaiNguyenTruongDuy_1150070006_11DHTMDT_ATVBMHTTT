@@ -1,0 +1,11 @@
+﻿Code ID,Code Name,Theme,Category,Retained Frequency,Percentage of retained assignments
+TIP,Trust in People,Key Influences,Influences,2,0.125
+TIT,Trust in Technology,Key Influences,Influences,1,0.0625
+ZT,Zero Trust,Key Influences,Influences,1,0.0625
+CRC,Compliance Requirements and Challenges,Key Influences,Influences,0,0.0
+ACT,Actionability,Willingness to Share,Enablers,3,0.1875
+REC,Reciprocity,Willingness to Share,Enablers,3,0.1875
+RET,Retribution,Willingness to Share,Enablers,2,0.125
+TRA,Tradecraft,Maturity of Capabilities,Enablers,1,0.0625
+PLA,Platform,Maturity of Capabilities,Enablers,1,0.0625
+GOV,Governance,Maturity of Capabilities,Enablers,2,0.125

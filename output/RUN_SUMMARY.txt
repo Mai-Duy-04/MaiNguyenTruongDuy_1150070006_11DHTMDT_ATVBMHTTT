@@ -1,0 +1,38 @@
+CTI SHARING RESEARCH REPRODUCTION - RUN SUMMARY
+Source: Abraham, Belanger & Daultrey (2025), DOI 10.1093/cybsec/tyaf016
+
+PUBLISHED-RESULT RECONSTRUCTION
+- Table 1 references: 7
+- Table 2: 40 experts across 4 groups
+- Table 3 original entries: 35 (cleaned supplementary copy: 34)
+
+SECONDARY ANALYSIS OF PUBLISHED QUOTATIONS (NOT ORIGINAL INTERVIEW DATA)
+- Published quotations analyzed: 8
+- Retained code assignments: 16
+- Excluded candidate assignments: 2
+- Context-only quotations: 1
+- Framework factors observed in this quotation subset: 9/10
+
+COMPARISON OF TEN FRAMEWORK FACTORS
+- Consistent: 6 (60%)
+- Partially consistent: 3 (30%)
+- Insufficient evidence: 1 (10%)
+
+VALIDATION
+- PASS: Table 1 selected references (observed=7; expected=7)
+- PASS: Table 2 expert groups (observed=4; expected=4)
+- PASS: Table 2 total experts (observed=40; expected=40)
+- PASS: Table 3 original listed entries (observed=35; expected=35)
+- PASS: Table 3 cleaned supplementary entries (observed=34; expected=34)
+- PASS: Published quotations available for secondary analysis (observed=8; expected=8)
+- PASS: Retained secondary code assignments (observed=16; expected=16)
+- PASS: Excluded candidate assignments (observed=2; expected=2)
+- PASS: Context-only quotations (observed=1; expected=1)
+- PASS: Framework factors in codebook (observed=10; expected=10)
+- PASS: Observed framework factors in retained codes (observed=9; expected=9)
+- PASS: Factors compared (observed=10; expected=10)
+- PASS: Consistent factors (observed=6; expected=6)
+- PASS: Partially consistent factors (observed=3; expected=3)
+- PASS: Insufficient-evidence factors (observed=1; expected=1)
+
+Interpretation: successful reconstruction of published descriptive outputs does not mean the unavailable 40 interview transcripts or the authors' original coding were rerun.
